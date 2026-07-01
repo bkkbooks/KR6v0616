@@ -1,0 +1,398 @@
+canonical_identifier: bkk:krp/KR6v0616/Y/v1
+canonical_location: https://kanripo.org/bkk/KR6v0616/Y/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 平凡的一生（重訂本）
+  identifiers:
+    krp: KR6v0616
+    cbeta: Y41n0039
+    cbeta_old_id: Y41n0039
+    authorityid: CA0008358
+    json_key: Y0039
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/Y/Y41/Y41n0039.xml
+    old_id: Y41n0039
+  edition:
+    short: 'Y'
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0616_000-Y.yaml, hash: 'sha256:2894dfb912def4e9c3cf4870f7bdcc78df7b8cf6936f1f44bb0c8d81d9221a5e'}
+  - {seq: 1, filename: KR6v0616_001-Y.yaml, hash: 'sha256:495adb37fca6555800ec604cbe1405efe05b18f0749b4861304d926678811393'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0616_000-Y.markers.yaml, hash: 'sha256:bb148894fea5fad4f8244fac855d1744d142855042a06857855118bde327c6a4'}
+  - {seq: 1, role: markers, filename: assets/KR6v0616_001-Y.markers.yaml, hash: 'sha256:47203a9ef5b9a4286a27fd4437449a12ddde85c44eeb6abc0c395ca7dc06b637'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-juan-start
+    span:
+    - body
+    - 0
+    - 77576
+  label: 平凡的一生
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 一　一生難忘是因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-2
+    span:
+    - body
+    - 827
+    - 827
+  label: 二　出家難
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-3
+    span:
+    - body
+    - 3080
+    - 3080
+  label: 三　普陀、廈門、武昌
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-4
+    span:
+    - body
+    - 4609
+    - 4609
+  label: 四　誰使我離開了普陀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-5
+    span:
+    - body
+    - 7485
+    - 7485
+  label: 五　最難得的八年
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-6
+    span:
+    - body
+    - 8671
+    - 8671
+  label: 六　三部書
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-7
+    span:
+    - body
+    - 9469
+    - 9469
+  label: 七　業緣未了死何難
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-8
+    span:
+    - body
+    - 11771
+    - 11771
+  label: 八　我回到了江南
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-9
+    span:
+    - body
+    - 13419
+    - 13419
+  label: 九　廈門、香港、臺灣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-10
+    span:
+    - body
+    - 15225
+    - 15225
+  label: 十　懷念大法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-11
+    span:
+    - body
+    - 16927
+    - 16927
+  label: 十一　墓庫運還是法運亨通
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-12
+    span:
+    - body
+    - 20166
+    - 20166
+  label: 十二　香港與我無緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-13
+    span:
+    - body
+    - 21167
+    - 21167
+  label: 十三　漫天風雨三部曲
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-14
+    span:
+    - body
+    - 27276
+    - 27276
+  label: 十四　佛法概論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-15
+    span:
+    - body
+    - 29349
+    - 29349
+  label: 十五　餘波蕩漾何時了
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-16
+    span:
+    - body
+    - 30952
+    - 30952
+  label: 十六　我真的病了
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-17
+    span:
+    - body
+    - 31901
+    - 31901
+  label: 十七　我離開了善導寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-18
+    span:
+    - body
+    - 34988
+    - 34988
+  label: 十八　有關建築的因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-19
+    span:
+    - body
+    - 36809
+    - 36809
+  label: 十九　好事不如無
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-20
+    span:
+    - body
+    - 38272
+    - 38272
+  label: 二十　實現了多年來的願望
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-21
+    span:
+    - body
+    - 40474
+    - 40474
+  label: 二一　內修與外弘
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-22
+    span:
+    - body
+    - 42353
+    - 42353
+  label: 二二　半天課
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-23
+    span:
+    - body
+    - 44694
+    - 44694
+  label: 二三　遊化菲律賓與星馬
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-24
+    span:
+    - body
+    - 47985
+    - 47985
+  label: 二四　有緣的善女人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-25
+    span:
+    - body
+    - 49450
+    - 49450
+  label: 二五　學友星散
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-26
+    span:
+    - body
+    - 51884
+    - 51884
+  label: 二六　寫作的回憶
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-27
+    span:
+    - body
+    - 57670
+    - 57670
+  label: 二七　出版的殊勝因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-28
+    span:
+    - body
+    - 62679
+    - 62679
+  label: 二八　傳戒因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-29
+    span:
+    - body
+    - 64356
+    - 64356
+  label: 二九　我與居士的佛教事業
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-30
+    span:
+    - body
+    - 66364
+    - 66364
+  label: 三十　老年病更多
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-31
+    span:
+    - body
+    - 69779
+    - 69779
+  label: 三一　大陸之旅
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-32
+    span:
+    - body
+    - 71491
+    - 71491
+  label: 三二　舊地重遊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-33
+    span:
+    - body
+    - 72476
+    - 72476
+  label: 三三　早年的修學歷程
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-34
+    span:
+    - body
+    - 74359
+    - 74359
+  label: 三四　我缺少些什麼
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-35
+    span:
+    - body
+    - 76801
+    - 76801
+  label: 三五　最後的篇章
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0616_Y_001-mulu-36
+    span:
+    - body
+    - 76950
+    - 76950
+  label: 出版後記
+  type: mulu
+  level: 1
+hash: sha256:74249e6fac14d8fbe0ec1c684c23ba7ca92b444ca79e82d4be259978ecdb4e09

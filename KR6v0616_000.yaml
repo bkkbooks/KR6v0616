@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0616/y/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 平凡的一生（重訂本）
+  edition:
+    short: 'y'
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/Y/Y41/Y41n0039.xml
+    old_id: Y41n0039
+hash: sha256:2894dfb912def4e9c3cf4870f7bdcc78df7b8cf6936f1f44bb0c8d81d9221a5e
